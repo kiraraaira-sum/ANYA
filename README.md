@@ -8,7 +8,7 @@
 
 <div align="center">
 
-<h3>HELLO, WORLD!</h3>
+<h3>HI, EVERYONE!</h3>
 
 <div align="justify">
 
@@ -21,5 +21,15 @@ interested in Data Analysis, Machine Learning, AI, and Language Learning.
 Currently building my skills in <b>Python, SQL, Pandas, and Data Visualization</b>
 through hands-on projects.
 </p>
+
+</div>
+
+<br>
+
+<h2 align="center"> TECH STACK</h2>
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,mysql,jupyter,git,github" />
 
 </div>
