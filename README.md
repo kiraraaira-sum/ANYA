@@ -36,11 +36,8 @@ through hands-on projects.
 
 <br>
 
-<h2 align="center">FOCUSING ON</h2>
-
 <div align="center">
-  <img src="./focusing_on_progress_fixed.png" width="100%">
-
+  <img src="./focusing%20on,%20goals%20and%20languages.jpg" width="100%">
 </div>
 
 <br>
