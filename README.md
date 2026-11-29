@@ -4,14 +4,14 @@
 
 <br>
 
-<h2> align="center" ABOUT ME</h2>
+<h2 align="center"> ABOUT ME</h2>
 
-<div> align="center">
+<div align="center">
 
 <h3>HELLO, WORLD!</h3>
 
 <p>
-I'm <b>Josefani Anya</b>b>, an Information Systems student at
+I'm <b>Josefani Anya Diantho</b>, an Information Systems student at
 <b>BINUS University</b> interested in Data Analysis, Machine Learning, and Language.
 </p>
 
