@@ -10,12 +10,11 @@
 
 <h3>HELLO, WORLD!</h3>
 
-<p>
-I'm <b>Josefani Anya Diantho</b>, an Information Systems student at
-<b>BINUS University</b> interested in Data Analysis, Machine Learning, and Language.
+<p style="text-align: justify;">
+I'm <b>Josefani Anya Diantho</b>, an <b>Information Systems student at BINUS University</b>interested in Data Analysis, Machine Learning, and Language.
 </p>
 
-<p>
+<p style="text-align: justify;">
   Currently building my skills in 
 <b>Python - SQL - Pandas - Data Visualization</b>
 through hands-on projects.
