@@ -39,7 +39,7 @@ through hands-on projects.
 <h2 align="center">FOCUSING ON</h2>
 
 <div align="center">
-  <img src="./assets/focusing_on_progress_fixed.png" width="100%">
+  <img src="./focusing_on_progress_fixed.png" width="100%">
 
 </div>
 
