@@ -93,7 +93,7 @@ through hands-on projects.
       </p>
 
       <p>
-       <a href="https://github.com/username/ecommerce-analysis">View Project</a>
+       <a href="https://github.com/kiraraaira-sum/ecommerce-sales-analysis">View Project</a>
       </p>
 
     </td>
