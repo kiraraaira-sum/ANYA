@@ -36,21 +36,10 @@ through hands-on projects.
 
 <br>
 
-<h2 align="center"> CURRENTLY LEARNING</h2>
+<h2 align="center">FOCUSING ON</h2>
 
-<div align="justify">
-
-📊 Data Analysis & Data Visualization  
-<br>
-🐍 Python & Pandas  
-<br>
-🗄️ SQL & Database Management  
-<br>
-💻 Information Systems  
-<br>
-🇯🇵 Japanese — JLPT N1  
-<br>
-🇬🇧 English — TOEFL Preparation
+<div align="center">
+  <img src="./assets/focusing_on_progress_fixed.png" width="100%">
 
 </div>
 
