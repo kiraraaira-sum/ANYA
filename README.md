@@ -62,16 +62,14 @@ through hands-on projects.
   <tr>
     <td width="50%" valign="top">
 
-    <br>
-
-<h2 align="center">📊 FEATURED PROJECTS</h2>
+<h2 align="center">FEATURED PROJECTS</h2>
 
 <table align="center">
 <tr>
 
 <td width="50%" valign="top">
 
-<h3>🛒 E-Commerce Data Analysis</h3>
+<h3>E-Commerce Data Analysis</h3>
 
 <p>
 Analyzing e-commerce data to discover purchasing trends,
@@ -90,7 +88,7 @@ customer behavior, and business insights.
 
 <td width="50%" valign="top">
 
-<h3>📈 Data Analysis Dashboard</h3>
+<h3>Data Analysis Dashboard</h3>
 
 <p>
 An interactive dashboard designed to present key metrics,
