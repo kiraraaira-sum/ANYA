@@ -36,9 +36,9 @@ through hands-on projects.
 
 <br>
 
-<h2 align="center">🌱 CURRENTLY LEARNING</h2>
+<h2 align="center"> CURRENTLY LEARNING</h2>
 
-<div align="center">
+<div align="justify">
 
 📊 Data Analysis & Data Visualization  
 <br>
@@ -53,3 +53,49 @@ through hands-on projects.
 🇬🇧 English — TOEFL Preparation
 
 </div>
+
+<br>
+
+<h2 align="center">📊 FEATURED PROJECTS</h2>
+
+<table align="center">
+  <tr>
+    <td width="50%" valign="top">
+
+      <h3>🛒 E-Commerce Data Analysis</h3>
+
+      <p>
+        Analyzing e-commerce data to discover purchasing trends,
+        customer behavior, and business insights.
+      </p>
+
+      <p>
+        <b>Python · Pandas · Data Analysis · Data Visualization</b>
+      </p>
+
+      <p>
+        🔗 <a href="LINK_REPOSITORY_KAMU">View Project</a>
+      </p>
+
+    </td>
+
+    <td width="50%" valign="top">
+
+      <h3>📈 Data Analysis Dashboard</h3>
+
+      <p>
+        An interactive dashboard designed to present key metrics,
+        trends, and insights from a data analysis project.
+      </p>
+
+      <p>
+        <b>Data Analysis · Visualization · Dashboard</b>
+      </p>
+
+      <p>
+       <a href="https://github.com/username/ecommerce-analysis">View Project</a>
+      </p>
+
+    </td>
+  </tr>
+</table>
