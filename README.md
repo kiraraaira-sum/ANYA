@@ -74,7 +74,7 @@ through hands-on projects.
       </p>
 
       <p>
-        🔗 <a href="LINK_REPOSITORY_KAMU">View Project</a>
+        🔗 <a href="https://github.com/kiraraaira-sum/ecommerce-sales-analysis">View Project</a>
       </p>
 
     </td>
