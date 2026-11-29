@@ -30,7 +30,7 @@ through hands-on projects.
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,mysql,jupyter,git,github" />
+<img src="https://skillicons.dev/icons?i=python,mysql,pandas,jupyter,git,github" />
 
 </div>
 
