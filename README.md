@@ -62,40 +62,53 @@ through hands-on projects.
   <tr>
     <td width="50%" valign="top">
 
-      <h3>🛒 E-Commerce Data Analysis</h3>
+    <br>
 
-      <p>
-        Analyzing e-commerce data to discover purchasing trends,
-        customer behavior, and business insights.
-      </p>
+<h2 align="center">📊 FEATURED PROJECTS</h2>
 
-      <p>
-        <b>Python · Pandas · Data Analysis · Data Visualization</b>
-      </p>
+<table align="center">
+<tr>
 
-      <p>
-        <a href="https://github.com/kiraraaira-sum/ecommerce-sales-analysis">View Project</a>
-      </p>
+<td width="50%" valign="top">
 
-    </td>
+<h3>🛒 E-Commerce Data Analysis</h3>
 
-    <td width="50%" valign="top">
+<p>
+Analyzing e-commerce data to discover purchasing trends,
+customer behavior, and business insights.
+</p>
 
-      <h3>📈 Data Analysis Dashboard</h3>
+<p>
+<b>Python · Pandas · Data Analysis · Data Visualization</b>
+</p>
 
-      <p>
-        An interactive dashboard designed to present key metrics,
-        trends, and insights from a data analysis project.
-      </p>
+<p>
+<a href="https://github.com/kiraraaira-sum/ecommerce-sales-analysis">View Project</a>
+</p>
 
-      <p>
-        <b>Data Analysis · Visualization · Dashboard</b>
-      </p>
+</td>
 
-      <p>
-       <a href="https://github.com/kiraraaira-sum/ecommerce-sales-analysis">View Project</a>
-      </p>
+<td width="50%" valign="top">
 
-    </td>
-  </tr>
+<h3>📈 Data Analysis Dashboard</h3>
+
+<p>
+An interactive dashboard designed to present key metrics,
+trends, and insights from a data analysis project.
+</p>
+
+<p>
+<b>Data Analysis · Visualization · Dashboard</b>
+</p>
+
+<p>
+<a href="https://github.com/kiraraaira-sum/ecommerce-sales-analysis">View Project</a>
+</p>
+
+</td>
+
+</tr>
 </table>
+
+     
+
