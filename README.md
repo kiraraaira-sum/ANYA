@@ -33,3 +33,23 @@ through hands-on projects.
 <img src="https://skillicons.dev/icons?i=python,mysql,jupyter,git,github" />
 
 </div>
+
+<br>
+
+<h2 align="center">🌱 CURRENTLY LEARNING</h2>
+
+<div align="center">
+
+📊 Data Analysis & Data Visualization  
+<br>
+🐍 Python & Pandas  
+<br>
+🗄️ SQL & Database Management  
+<br>
+💻 Information Systems  
+<br>
+🇯🇵 Japanese — JLPT N1  
+<br>
+🇬🇧 English — TOEFL Preparation
+
+</div>
