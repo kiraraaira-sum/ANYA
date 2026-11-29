@@ -56,7 +56,7 @@ through hands-on projects.
 
 <br>
 
-<h2 align="center">📊 FEATURED PROJECTS</h2>
+<h2 align="center">FEATURED PROJECTS</h2>
 
 <table align="center">
   <tr>
@@ -74,7 +74,7 @@ through hands-on projects.
       </p>
 
       <p>
-        🔗 <a href="https://github.com/kiraraaira-sum/ecommerce-sales-analysis">View Project</a>
+        <a href="https://github.com/kiraraaira-sum/ecommerce-sales-analysis">View Project</a>
       </p>
 
     </td>
