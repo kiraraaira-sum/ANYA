@@ -64,10 +64,13 @@
 </table>
 
 <br>
-
-<div align="center">
-  <img src="./itsuki_quotes.jpg" width="100%">
-</div>
+<p align="center">
+  <img
+    src="./itsuki%20quotes.jpg"
+    alt="Itsuki Quote"
+    width="100%"
+  />
+</p>
 
 <h2>🎯 Goals & Languages</h2>
 
