@@ -72,6 +72,16 @@
   />
 </p>
 
+<h2>📊 GitHub Activity</h2>
+
+<p align="center">
+  <img
+    src="./assets/rhythm.light.svg"
+    alt="GitHub Activity Rhythm"
+    width="100%"
+  />
+</p>
+
 <h2>🎯 Goals & Languages</h2>
 
 <table width="100%">
