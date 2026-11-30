@@ -12,13 +12,15 @@
 
 <br>
 
+<h2 align="center">📊 GITHUB STATS</h2>
+
 <p align="center">
-  <img 
-    src="https://github-readme-stats.vercel.app/api?username=kiraraaira-sum&show_icons=true&include_all_commits=true&count_private=true&theme=radical&hide_border=true"
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=kiraraaira-sum&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=fff5f0&title_color=f15a4a&text_color=555555&icon_color=ff8a65"
     height="180"
   />
-  <img 
-    src="https://streak-stats.demolab.com/?user=kiraraaira-sum&theme=radical&hide_border=true"
+  <img
+    src="https://streak-stats.demolab.com/?user=kiraraaira-sum&hide_border=true&background=fff5f0&ring=f15a4a&fire=ff7043&currStreakLabel=f15a4a&sideLabels=f15a4a&dates=777777&currStreakNum=ff7043&sideNums=ff7043"
     height="180"
   />
 </p>
