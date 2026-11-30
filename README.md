@@ -36,73 +36,44 @@
 </div>
 
 <br>
-
 <h2>🎯 Goals & Languages</h2>
 
-<table>
+<table width="100%">
 <tr>
 
-<td width="50%" align="center">
+<td width="55%" valign="top">
 
 <h3>🎯 GOALS</h3>
 
-<img src="https://img.shields.io/badge/JLPT_N1-Target_2028-E75480?style=for-the-badge&logo=bookstack&logoColor=white">
+<p>⭐ <b>JLPT N1</b> — <code>Target 2028</code></p>
 
-<br><br>
+<p>📊 <b>Data Analysis</b><br>
+<code>████████████████░░░░</code> <b>80%</b></p>
 
-📊 <b>Data Analysis</b>
+<p>💻 <b>Portfolio</b><br>
+<code>██████████████░░░░░░</code> <b>70%</b></p>
 
-<br>
-
-<code>████████████████░░░░</code> <b>80%</b>
-
-<br><br>
-
-💻 <b>Portfolio</b>
-
-<br>
-
-<code>██████████████░░░░░░</code> <b>70%</b>
-
-<br><br>
-
-🚀 <b>Career Growth</b>
-
-<br>
-
-<code>███████████░░░░░░░░░</code> <b>55%</b>
+<p>🚀 <b>Career Growth</b><br>
+<code>███████████░░░░░░░░░</code> <b>55%</b></p>
 
 </td>
 
-<td width="50%" align="center">
+<td width="45%" valign="top">
 
 <h3>🌐 LANGUAGES</h3>
 
-<br>
+<p>🇮🇩 <b>Indonesian</b> — <code>Native</code> <b>100%</b></p>
 
-🇮🇩 <b>Indonesian</b><br>
-<img src="https://img.shields.io/badge/Native-100%25-E75480?style=flat-square">
+<p>🇬🇧 <b>English</b> — <code>TOEFL Preparation</code> <b>45%</b></p>
 
-<br><br>
+<p>🇯🇵 <b>Japanese</b> — <code>JLPT N1</code> <b>75%</b></p>
 
-🇬🇧 <b>English</b><br>
-<img src="https://img.shields.io/badge/TOEFL_Preparation-45%25-9B59B6?style=flat-square">
-
-<br><br>
-
-🇯🇵 <b>Japanese</b><br>
-<img src="https://img.shields.io/badge/JLPT_N1-75%25-3498DB?style=flat-square">
-
-<br><br>
-
-🇩🇪 <b>German</b><br>
-<img src="https://img.shields.io/badge/B1_Intermediate-60%25-F1C40F?style=flat-square">
+<p>🇩🇪 <b>German</b> — <code>B1 Intermediate</code> <b>60%</b></p>
 
 </td>
 
 </tr>
 </table>
-
 <br>
 
 <h2 align="center">FEATURED PROJECTS</h2>
