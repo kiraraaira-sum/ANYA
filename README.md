@@ -42,41 +42,67 @@
 <table>
 <tr>
 
-<td width="50%">
+<td width="50%" align="center">
 
 <h3>🎯 GOALS</h3>
 
-<p>⭐ <b>JLPT N1</b></p>
-<p>Target: <code>2028</code></p>
+<img src="https://img.shields.io/badge/JLPT_N1-Target_2028-E75480?style=for-the-badge&logo=bookstack&logoColor=white">
 
-<hr>
+<br><br>
 
-<p>📊 <b>Data Analysis</b></p>
-<p>More analysis & visualization projects</p>
+📊 <b>Data Analysis</b>
 
-<hr>
+<br>
 
-<p>💻 <b>Portfolio</b></p>
-<p>Build a stronger data-driven portfolio</p>
+<code>████████████████░░░░</code> <b>80%</b>
+
+<br><br>
+
+💻 <b>Portfolio</b>
+
+<br>
+
+<code>██████████████░░░░░░</code> <b>70%</b>
+
+<br><br>
+
+🚀 <b>Career Growth</b>
+
+<br>
+
+<code>███████████░░░░░░░░░</code> <b>55%</b>
 
 </td>
 
-<td width="50%">
+<td width="50%" align="center">
 
 <h3>🌐 LANGUAGES</h3>
 
-<p>🇮🇩 <b>Indonesian</b> — Native</p>
+<br>
 
-<p>🇬🇧 <b>English</b> — TOEFL Preparation</p>
+🇮🇩 <b>Indonesian</b><br>
+<img src="https://img.shields.io/badge/Native-100%25-E75480?style=flat-square">
 
-<p>🇯🇵 <b>Japanese</b> — JLPT N1</p>
+<br><br>
 
-<p>🇩🇪 <b>German</b> — B1 Intermediate</p>
+🇬🇧 <b>English</b><br>
+<img src="https://img.shields.io/badge/TOEFL_Preparation-45%25-9B59B6?style=flat-square">
+
+<br><br>
+
+🇯🇵 <b>Japanese</b><br>
+<img src="https://img.shields.io/badge/JLPT_N1-75%25-3498DB?style=flat-square">
+
+<br><br>
+
+🇩🇪 <b>German</b><br>
+<img src="https://img.shields.io/badge/B1_Intermediate-60%25-F1C40F?style=flat-square">
 
 </td>
 
 </tr>
 </table>
+
 <br>
 
 <h2 align="center">FEATURED PROJECTS</h2>
