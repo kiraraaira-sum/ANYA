@@ -40,7 +40,7 @@
 ## 🎯 Goals & Languages
 
 <p align="center">
-  <a href="https://URL-VERCEL-KAMU.vercel.app">
+  <a href="https://anya-orpin.vercel.app">
     <img src="https://img.shields.io/badge/✨%20Open%20Goals%20%26%20Languages-ff6b81?style=for-the-badge&logo=vercel&logoColor=white" alt="Goals & Languages">
   </a>
 </p>
