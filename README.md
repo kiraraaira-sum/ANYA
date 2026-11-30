@@ -38,7 +38,7 @@
 <br>
 
 <div align="center">
-  <img src="./focusing%20on,%20goals%20and%20languages.jpg" width="100%">
+  <img src="./index.html" width="100%">
 </div>
 
 <br>
