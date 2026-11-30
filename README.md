@@ -80,97 +80,20 @@
   />
 </p>
 
-<h2>🎯 Goals & Languages</h2>
+## 🍊 Let's Connect
 
-<table width="100%">
-<tr>
-
-<td width="55%" valign="top">
-
-<h3>🎯 GOALS</h3>
-
-<p>⭐ <b>JLPT N1</b> — <code>Target 2028</code></p>
-
-<p>📊 <b>Data Analysis</b><br>
-<code>████████████████░░░░</code> <b>80%</b></p>
-
-<p>💻 <b>Portfolio</b><br>
-<code>██████████████░░░░░░</code> <b>70%</b></p>
-
-<p>🚀 <b>Career Growth</b><br>
-<code>███████████░░░░░░░░░</code> <b>55%</b></p>
-
-</td>
-
-<td width="45%" valign="top">
-
-<h3>🌐 LANGUAGES</h3>
-
-<p>🇮🇩 <b>Indonesian</b> — <code>Native</code> <b>100%</b></p>
-
-<p>🇬🇧 <b>English</b> — <code>TOEFL Preparation</code> <b>45%</b></p>
-
-<p>🇯🇵 <b>Japanese</b> — <code>JLPT N1</code> <b>75%</b></p>
-
-<p>🇩🇪 <b>German</b> — <code>B1 Intermediate</code> <b>60%</b></p>
-
-</td>
-
-</tr>
-</table>
-<br>
-
-<h2 align="center">FEATURED PROJECTS</h2>
-
-<table align="center">
-  <tr>
-    <td width="50%" valign="top">
-
-<h2 align="center">FEATURED PROJECTS</h2>
-
-<table align="center">
-<tr>
-
-<td width="50%" valign="top">
-
-<h3>E-Commerce Data Analysis</h3>
-
-<p>
-Analyzing e-commerce data to discover purchasing trends,
-customer behavior, and business insights.
+<p align="center">
+  <a href="https://github.com/kiraraaira-sum">
+    <img src="https://img.shields.io/badge/GitHub-3A2525?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/">
+    <img src="https://img.shields.io/badge/LinkedIn-E98A5A?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:josefanianya05@gmail.com">
+    <img src="https://img.shields.io/badge/Email-F2A65A?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
 </p>
 
-<p>
-<b>Python · Pandas · Data Analysis · Data Visualization</b>
+<p align="center">
+  <i>Always curious, always learning. Let's connect and grow together! 🍊</i>
 </p>
-
-<p>
-<a href="https://github.com/kiraraaira-sum/ecommerce-sales-analysis">View Project</a>
-</p>
-
-</td>
-
-<td width="50%" valign="top">
-
-<h3>Data Analysis Dashboard</h3>
-
-<p>
-An interactive dashboard designed to present key metrics,
-trends, and insights from a data analysis project.
-</p>
-
-<p>
-<b>Data Analysis · Visualization · Dashboard</b>
-</p>
-
-<p>
-<a href="https://github.com/kiraraaira-sum/ecommerce-sales-analysis">View Project</a>
-</p>
-
-</td>
-
-</tr>
-</table>
-
-     
-
