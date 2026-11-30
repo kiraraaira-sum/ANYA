@@ -34,7 +34,15 @@
   <img src="https://img.shields.io/badge/GitHub-5C4033?style=for-the-badge&logo=github&logoColor=white" />
 </p>
 </div>
+<h2>📊 GitHub Activity</h2>
 
+<p align="center">
+  <img
+    src="./assets/rhythm.light.svg"
+    alt="GitHub Activity Rhythm"
+    width="100%"
+  />
+</p>
 <p align="center">
   <img
     src="assets/contributions.svg"
@@ -68,16 +76,6 @@
   <img
     src="./itsuki%20quotes.jpg"
     alt="Itsuki Quote"
-    width="100%"
-  />
-</p>
-
-<h2>📊 GitHub Activity</h2>
-
-<p align="center">
-  <img
-    src="./assets/rhythm.light.svg"
-    alt="GitHub Activity Rhythm"
     width="100%"
   />
 </p>
