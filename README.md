@@ -13,7 +13,7 @@
 <p align="center">
   Hi! I'm <b>Josefani Anya</b> 👋<br>
   I'm currently studying and building my skills in
-  <b>Data Analysis</b> and <b>Industrial Engineering</b>.
+  <b>Data Analysis</b> and <b>Backend Development</b>.
 </p>
 
 <p align="center">
