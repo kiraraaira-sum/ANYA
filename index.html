@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anya — Goals & Languages</title>
+  <style>
+    :root{
+      --coral:#f25f5c;
+      --orange:#f47b57;
+      --peach:#fff1ed;
+      --cream:#fffaf7;
+      --ink:#262225;
+      --muted:#74696d;
+      --line:#ead8d3;
+      --pink:#ffd9d3;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      min-height:100vh;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color:var(--ink);
+      background:
+        radial-gradient(circle at 8% 10%, #ffd9d3 0 10%, transparent 25%),
+        radial-gradient(circle at 92% 90%, #ffe5bd 0 8%, transparent 24%),
+        var(--cream);
+    }
+    .shell{max-width:1180px;margin:auto;padding:24px}
+    nav{
+      display:flex;align-items:center;justify-content:space-between;
+      padding:18px 22px;border:1px solid var(--line);border-radius:22px;
+      background:rgba(255,250,247,.82);backdrop-filter:blur(14px);
+      position:sticky;top:14px;z-index:20;box-shadow:0 12px 35px rgba(95,48,42,.08)
+    }
+    .brand{font-family:Georgia,serif;font-size:28px;font-weight:800;letter-spacing:.04em}
+    .brand span{color:var(--coral)}
+    nav .links{display:flex;gap:10px}
+    nav a{
+      color:var(--ink);text-decoration:none;padding:10px 16px;border-radius:999px;
+      font-weight:700;font-size:14px;transition:.2s
+    }
+    nav a:hover{background:var(--pink);transform:translateY(-1px)}
+    .hero{
+      min-height:600px;margin-top:24px;padding:64px;
+      border-radius:34px;overflow:hidden;position:relative;
+      background:linear-gradient(135deg,#ef594f 0%,#f36b57 52%,#f58a63 100%);
+      color:white;box-shadow:0 24px 60px rgba(170,66,54,.22);
+      display:flex;align-items:center;
+    }
+    .hero-copy{width:100%;max-width:760px;position:relative;z-index:3;text-align:center;margin:0 auto}
+    .eyebrow{
+      display:inline-flex;align-items:center;gap:8px;
+      padding:8px 12px;border-radius:999px;background:rgba(255,255,255,.17);
+      border:1px solid rgba(255,255,255,.25);font-size:13px;font-weight:800;
+    }
+    h1{font-size:clamp(44px,7vw,78px);line-height:.95;margin:20px 0 18px;letter-spacing:-.055em}
+    .hero p{max-width:650px;margin-left:auto;margin-right:auto;font-size:17px;line-height:1.7;color:#fff3ef}
+    .hint{margin-top:28px;font-size:13px;opacity:.82}
+    .spark{
+      position:absolute;border-radius:50%;background:#ffd96a;opacity:.9;animation:float 4s ease-in-out infinite;
+    }
+    .s1{width:10px;height:10px;right:43%;top:18%}.s2{width:7px;height:7px;right:12%;top:38%;animation-delay:1s}.s3{width:12px;height:12px;right:36%;top:53%;animation-delay:2s}
+    @keyframes float{50%{transform:translateY(-13px) rotate(20deg)}}
+    section{scroll-margin-top:110px;padding:72px 0 0}
+    .section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:24px}
+    .section-head h2{margin:0;font-size:34px;letter-spacing:-.03em}
+    .section-head p{margin:0;color:var(--muted);font-size:14px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{
+      border:1px solid var(--line);border-radius:24px;padding:25px;
+      background:white;box-shadow:0 12px 30px rgba(70,35,32,.06);
+      transition:.25s;position:relative;overflow:hidden;
+    }
+    .card:hover{transform:translateY(-5px);box-shadow:0 20px 40px rgba(70,35,32,.1);border-color:#f1b4a9}
+    .year{font-size:13px;font-weight:900;color:var(--coral);letter-spacing:.12em}
+    .card h3{margin:8px 0 10px;font-size:21px}
+    .card p{color:var(--muted);line-height:1.65;font-size:14px}
+    .tag{
+      display:inline-block;margin-top:10px;padding:6px 10px;border-radius:999px;
+      background:var(--peach);color:#b94b45;font-size:12px;font-weight:800
+    }
+    .language-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+    .lang{
+      padding:24px;border:1px solid var(--line);border-radius:22px;background:white;
+      display:flex;align-items:center;gap:15px;transition:.25s
+    }
+    .lang:hover{transform:translateY(-4px);background:#fff7f4}
+    .flag{font-size:30px}
+    .lang strong{display:block}.lang small{display:block;color:var(--muted);margin-top:4px}
+    footer{text-align:center;color:var(--muted);font-size:12px;padding:60px 0 24px}
+    @media(max-width:800px){
+      .shell{padding:14px}.hero{padding:36px 28px;min-height:690px;align-items:flex-start}
+      .hero-copy{width:100%}.hero p{max-width:90%}
+      .grid{grid-template-columns:1fr}.language-grid{grid-template-columns:1fr 1fr}
+      nav{top:8px}.brand{font-size:23px}
+    }
+    @media(max-width:520px){
+      .language-grid{grid-template-columns:1fr}.hero{min-height:670px}
+      nav a{padding:8px 10px}
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <nav>
+      <div class="brand">ANYA<span>.</span></div>
+      <div class="links">
+        <a href="#goals">Goals</a>
+        <a href="#languages">Languages</a>
+      </div>
+    </nav>
+
+    <main>
+      <div class="hero">
+        <div class="hero-copy">
+          <span class="eyebrow">✦ MY CURRENT JOURNEY</span>
+          <h1>Goals &<br>Languages</h1>
+          <p>
+            A small space for the things I'm working toward — from Japanese
+            and English to building stronger data and portfolio skills.
+          </p>
+        </div>
+      </div>
+
+      <section id="goals">
+        <div class="section-head">
+          <div><h2>Goals</h2><p>What I'm aiming to build and achieve.</p></div>
+        </div>
+        <div class="grid">
+          <article class="card">
+            <div class="year">2028</div>
+            <h3>Reach the next level</h3>
+            <p>Target JLPT N1 and keep developing stronger Japanese skills.</p>
+            <span class="tag">JLPT N1</span>
+          </article>
+          <article class="card">
+            <div class="year">PROJECTS</div>
+            <h3>Build data projects</h3>
+            <p>Complete more data analysis and visualization projects from real-world datasets.</p>
+            <span class="tag">Data Analysis</span>
+          </article>
+          <article class="card">
+            <div class="year">PORTFOLIO</div>
+            <h3>Keep improving</h3>
+            <p>Grow a practical portfolio and become more confident with data-driven work.</p>
+            <span class="tag">Portfolio</span>
+          </article>
+        </div>
+      </section>
+
+      <section id="languages">
+        <div class="section-head">
+          <div><h2>Languages</h2><p>Languages I'm learning and using.</p></div>
+        </div>
+        <div class="language-grid">
+          <div class="lang"><div class="flag">🇮🇩</div><div><strong>Indonesian</strong><small>Native</small></div></div>
+          <div class="lang"><div class="flag">🇬🇧</div><div><strong>English</strong><small>TOEFL Preparation</small></div></div>
+          <div class="lang"><div class="flag">🇯🇵</div><div><strong>Japanese</strong><small>JLPT N1 Goal</small></div></div>
+          <div class="lang"><div class="flag">🇩🇪</div><div><strong>German</strong><small>B1 — Intermediate</small></div></div>
+        </div>
+      </section>
+    </main>
+
+    <footer>Made with curiosity, consistency, and a little bit of orange ✦</footer>
+  </div>
+</body>
+</html>
