@@ -23,11 +23,11 @@
   />
 </p>
 
-<h2 align="center"> TECH STACK</h2>
+<h2 align="center">🛠️ TECH STACK</h2>
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,mysql,pandas,jupyter,git,github" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,pandas,jupyter,mysql,git,github&perline=6" />
+</p>
 
 </div>
 
