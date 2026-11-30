@@ -81,9 +81,6 @@
 </p>
 
 ## 🍊 Let's Connect
-
-## 🍊 Let's Connect
-
 <p align="center">
   <a href="https://github.com/kiraraaira-sum">
     <img src="https://img.shields.io/badge/GitHub-3A2525?style=for-the-badge&logo=github&logoColor=white" />
@@ -94,7 +91,6 @@
   <a href="https://instagram.com/jsfany.dth">
     <img src="https://img.shields.io/badge/Instagram-F2A65A?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
-</p>
   <a href="mailto:josefanianya05@gmail.com">
     <img src="https://img.shields.io/badge/Email-F2A65A?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
