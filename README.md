@@ -37,9 +37,17 @@
 
 <br>
 
-<div align="center">
-  <img src="./index.html" width="100%">
-</div>
+## 🎯 Goals & Languages
+
+<p align="center">
+  <a href="https://URL-VERCEL-KAMU.vercel.app">
+    <img src="https://img.shields.io/badge/✨%20Open%20Goals%20%26%20Languages-ff6b81?style=for-the-badge&logo=vercel&logoColor=white" alt="Goals & Languages">
+  </a>
+</p>
+
+<p align="center">
+  <i>Click to explore my goals and language journey.</i>
+</p>
 
 <br>
 
