@@ -4,22 +4,20 @@
 
 <br>
 
-<h2 align="center"> ABOUT ME</h2>
+<h2 align="center">ABOUT ME</h2>
 
-<div align="center">
-
-<h3>HI, EVERYONE!</h3>
-
-<div align="justify">
-
-<p>
-I'm <b>Josefani Anya Diantho</b>, an <b>Information Systems student at BINUS University</b>
-interested in Data Analysis, Machine Learning, AI, and Language Learning.
+<p align="center">
+  <img src="./ABOUT_ME_GIF_compressed.gif" width="100%">
 </p>
 
-<p>
-Currently building my skills in <b>Python, SQL, Pandas, and Data Visualization</b>
-through hands-on projects.
+<p align="center">
+  Hi! I'm <b>Josefani Anya</b> 👋<br>
+  I'm currently studying and building my skills in
+  <b>Data Analysis</b> and <b>Industrial Engineering</b>.
+</p>
+
+<p align="center">
+  <b>Python • SQL • Pandas • Data Visualization</b>
 </p>
 
 </div>
