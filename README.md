@@ -45,17 +45,23 @@
 
 <h2>💻 Language Statistics</h2>
 
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=kiraraaira-sum&layout=donut&size_weight=0&count_weight=1&langs_count=5&custom_title=Top%20Languages%20by%20Repositories&title_color=E06B3C&text_color=3A2525&bg_color=FFF8F3&border_color=F2A65A"
-    width="400"
-  />
-  <img
-    src="assets/language-commits.svg"
-    alt="Top Languages by Commits"
-    width="400"
-  />
-</p>
+<table align="center" border="0">
+  <tr>
+    <td align="center" width="50%">
+      <img
+        src="https://github-readme-stats.vercel.app/api/top-langs/?username=kiraraaira-sum&layout=donut&size_weight=0&count_weight=1&langs_count=5&custom_title=Top%20Languages%20by%20Repositories&title_color=E06B3C&text_color=3A2525&bg_color=FFF8F3&border_color=F2A65A"
+        width="100%"
+      />
+    </td>
+    <td align="center" width="50%">
+      <img
+        src="assets/language-commits.svg"
+        alt="Top Languages by Commits"
+        width="100%"
+      />
+    </td>
+  </tr>
+</table>
 
 <br>
 <h2>🎯 Goals & Languages</h2>
