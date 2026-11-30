@@ -4,20 +4,8 @@
 
 <br>
 
-<h2 align="center">ABOUT ME</h2>
-
 <p align="center">
   <img src="./ABOUT_ME_GIF_compressed.gif" width="100%">
-</p>
-
-<p align="center">
-  Hi! I'm <b>Josefani Anya</b> 👋<br>
-  I'm currently studying and building my skills in
-  <b>Data Analysis</b> and <b>Backend Development</b>.
-</p>
-
-<p align="center">
-  <b>Python • SQL • Pandas • Data Visualization</b>
 </p>
 
 </div>
