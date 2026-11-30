@@ -37,18 +37,46 @@
 
 <br>
 
-## 🎯 Goals & Languages
+<h2>🎯 Goals & Languages</h2>
 
-<p align="center">
-  <a href="https://anya-orpin.vercel.app">
-    <img src="https://img.shields.io/badge/✨%20Open%20Goals%20%26%20Languages-ff6b81?style=for-the-badge&logo=vercel&logoColor=white" alt="Goals & Languages">
-  </a>
-</p>
+<table>
+<tr>
 
-<p align="center">
-  <i>Click to explore my goals and language journey.</i>
-</p>
+<td width="50%">
 
+<h3>🎯 GOALS</h3>
+
+<p>⭐ <b>JLPT N1</b></p>
+<p>Target: <code>2028</code></p>
+
+<hr>
+
+<p>📊 <b>Data Analysis</b></p>
+<p>More analysis & visualization projects</p>
+
+<hr>
+
+<p>💻 <b>Portfolio</b></p>
+<p>Build a stronger data-driven portfolio</p>
+
+</td>
+
+<td width="50%">
+
+<h3>🌐 LANGUAGES</h3>
+
+<p>🇮🇩 <b>Indonesian</b> — Native</p>
+
+<p>🇬🇧 <b>English</b> — TOEFL Preparation</p>
+
+<p>🇯🇵 <b>Japanese</b> — JLPT N1</p>
+
+<p>🇩🇪 <b>German</b> — B1 Intermediate</p>
+
+</td>
+
+</tr>
+</table>
 <br>
 
 <h2 align="center">FEATURED PROJECTS</h2>
