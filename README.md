@@ -12,6 +12,17 @@
 
 <br>
 
+<p align="center">
+  <img 
+    src="https://github-readme-stats.vercel.app/api?username=kiraraaira-sum&show_icons=true&include_all_commits=true&count_private=true&theme=radical&hide_border=true"
+    height="180"
+  />
+  <img 
+    src="https://streak-stats.demolab.com/?user=kiraraaira-sum&theme=radical&hide_border=true"
+    height="180"
+  />
+</p>
+
 <h2 align="center"> TECH STACK</h2>
 
 <div align="center">
