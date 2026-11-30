@@ -43,6 +43,21 @@
   />
 </p>
 
+<h2>💻 Language Statistics</h2>
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=kiraraaira-sum&layout=donut&size_weight=0&count_weight=1&langs_count=5&title_color=E06B3C&text_color=3A2525&bg_color=FFF8F3&border_color=F2A65A"
+    width="48%"
+  />
+
+  <img
+    src="assets/language-commits.svg"
+    alt="Top Languages by Commits"
+    width="48%"
+  />
+</p>
+
 <br>
 <h2>🎯 Goals & Languages</h2>
 
