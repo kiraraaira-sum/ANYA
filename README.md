@@ -64,6 +64,11 @@
 </table>
 
 <br>
+
+<div align="center">
+  <img src="./itsuki_quotes.jpg" width="100%">
+</div>
+
 <h2>🎯 Goals & Languages</h2>
 
 <table width="100%">
