@@ -23,7 +23,7 @@
   />
 </p>
 
-<h2>🛠️ TECH STACK</h2>
+<h2>🛠️ Tech Stack</h2>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-F15A4A?style=for-the-badge&logo=python&logoColor=white" />
@@ -80,7 +80,7 @@
   />
 </p>
 
-## 🍊 Let's Connect
+## 👤 Let's Connect
 <p align="center">
   <a href="https://github.com/kiraraaira-sum">
     <img src="https://img.shields.io/badge/GitHub-3A2525?style=for-the-badge&logo=github&logoColor=white" />
@@ -97,5 +97,5 @@
 </p>
 
 <p align="center">
-  <i>Always curious, always learning. Let's connect and grow together! 🍊</i>
+  <i>Always curious, always learning. Let's connect and grow together!</i>
 </p>
