@@ -35,6 +35,14 @@
 </p>
 </div>
 
+<p align="center">
+  <img
+    src="assets/contributions.svg"
+    alt="GitHub Contribution Graph"
+    width="100%"
+  />
+</p>
+
 <br>
 <h2>🎯 Goals & Languages</h2>
 
