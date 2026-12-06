@@ -3,18 +3,19 @@
 <rect x=".5" y=".5" width="871" height="221" rx="12" fill="#0a0a0b" stroke="#3d2c1c"/>
 <text x="24" y="38" fill="#ededea" font-family="Geist, 'Geist Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="500">81 contributions in the last year</text>
 <g fill="#878786" font-family="Geist, 'Geist Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11">
-<text x="71" y="62">Dec</text>
-<text x="131" y="62">Jan</text>
-<text x="191" y="62">Feb</text>
-<text x="251" y="62">Mar</text>
-<text x="326" y="62">Apr</text>
-<text x="386" y="62">May</text>
-<text x="461" y="62">Jun</text>
-<text x="521" y="62">Jul</text>
-<text x="581" y="62">Aug</text>
-<text x="656" y="62">Sep</text>
-<text x="716" y="62">Oct</text>
-<text x="776" y="62">Nov</text>
+<text x="56" y="62">Dec</text>
+<text x="116" y="62">Jan</text>
+<text x="176" y="62">Feb</text>
+<text x="236" y="62">Mar</text>
+<text x="311" y="62">Apr</text>
+<text x="371" y="62">May</text>
+<text x="446" y="62">Jun</text>
+<text x="506" y="62">Jul</text>
+<text x="566" y="62">Aug</text>
+<text x="641" y="62">Sep</text>
+<text x="701" y="62">Oct</text>
+<text x="761" y="62">Nov</text>
+<text x="836" y="62">Dec</text>
 <text x="24" y="97">Mon</text>
 <text x="24" y="127">Wed</text>
 <text x="24" y="157">Fri</text>
@@ -291,14 +292,14 @@
 <rect class="day" x="626" y="87" width="12" height="12" rx="2.5" fill="#1c1c1d"/>
 <rect class="day" x="626" y="102" width="12" height="12" rx="2.5" fill="#1c1c1d"/>
 <rect class="day" x="626" y="117" width="12" height="12" rx="2.5" fill="#1c1c1d"/>
-<rect class="day" x="626" y="132" width="12" height="12" rx="2.5" fill="#1c1c1d"/>
+<rect class="day" x="626" y="132" width="12" height="12" rx="2.5" fill="#f2a65a"/>
 <rect class="day" x="626" y="147" width="12" height="12" rx="2.5" fill="#1c1c1d"/>
 <rect class="day" x="626" y="162" width="12" height="12" rx="2.5" fill="#1c1c1d"/>
 <rect class="day" x="641" y="72" width="12" height="12" rx="2.5" fill="#1c1c1d"/>
 <rect class="day" x="641" y="87" width="12" height="12" rx="2.5" fill="#1c1c1d"/>
 <rect class="day" x="641" y="102" width="12" height="12" rx="2.5" fill="#1c1c1d"/>
 <rect class="day" x="641" y="117" width="12" height="12" rx="2.5" fill="#1c1c1d"/>
-<rect class="day" x="641" y="132" width="12" height="12" rx="2.5" fill="#f2a65a"/>
+<rect class="day" x="641" y="132" width="12" height="12" rx="2.5" fill="#1c1c1d"/>
 <rect class="day" x="641" y="147" width="12" height="12" rx="2.5" fill="#1c1c1d"/>
 <rect class="day" x="641" y="162" width="12" height="12" rx="2.5" fill="#1c1c1d"/>
 <rect class="day" x="656" y="72" width="12" height="12" rx="2.5" fill="#1c1c1d"/>
@@ -353,15 +354,15 @@
 <rect class="day" x="761" y="72" width="12" height="12" rx="2.5" fill="#1c1c1d"/>
 <rect class="day" x="761" y="87" width="12" height="12" rx="2.5" fill="#1c1c1d"/>
 <rect class="day" x="761" y="102" width="12" height="12" rx="2.5" fill="#1c1c1d"/>
-<rect class="day" x="761" y="117" width="12" height="12" rx="2.5" fill="#1c1c1d"/>
-<rect class="day" x="761" y="132" width="12" height="12" rx="2.5" fill="#1c1c1d"/>
+<rect class="day" x="761" y="117" width="12" height="12" rx="2.5" fill="#bf8449"/>
+<rect class="day" x="761" y="132" width="12" height="12" rx="2.5" fill="#8a6036"/>
 <rect class="day" x="761" y="147" width="12" height="12" rx="2.5" fill="#1c1c1d"/>
 <rect class="day" x="761" y="162" width="12" height="12" rx="2.5" fill="#1c1c1d"/>
 <rect class="day" x="776" y="72" width="12" height="12" rx="2.5" fill="#1c1c1d"/>
 <rect class="day" x="776" y="87" width="12" height="12" rx="2.5" fill="#1c1c1d"/>
 <rect class="day" x="776" y="102" width="12" height="12" rx="2.5" fill="#1c1c1d"/>
-<rect class="day" x="776" y="117" width="12" height="12" rx="2.5" fill="#bf8449"/>
-<rect class="day" x="776" y="132" width="12" height="12" rx="2.5" fill="#8a6036"/>
+<rect class="day" x="776" y="117" width="12" height="12" rx="2.5" fill="#1c1c1d"/>
+<rect class="day" x="776" y="132" width="12" height="12" rx="2.5" fill="#1c1c1d"/>
 <rect class="day" x="776" y="147" width="12" height="12" rx="2.5" fill="#1c1c1d"/>
 <rect class="day" x="776" y="162" width="12" height="12" rx="2.5" fill="#1c1c1d"/>
 <rect class="day" x="791" y="72" width="12" height="12" rx="2.5" fill="#1c1c1d"/>
@@ -374,24 +375,18 @@
 <rect class="day" x="806" y="72" width="12" height="12" rx="2.5" fill="#1c1c1d"/>
 <rect class="day" x="806" y="87" width="12" height="12" rx="2.5" fill="#1c1c1d"/>
 <rect class="day" x="806" y="102" width="12" height="12" rx="2.5" fill="#1c1c1d"/>
-<rect class="day" x="806" y="117" width="12" height="12" rx="2.5" fill="#1c1c1d"/>
+<rect class="day" x="806" y="117" width="12" height="12" rx="2.5" fill="#f2a65a"/>
 <rect class="day" x="806" y="132" width="12" height="12" rx="2.5" fill="#1c1c1d"/>
 <rect class="day" x="806" y="147" width="12" height="12" rx="2.5" fill="#1c1c1d"/>
 <rect class="day" x="806" y="162" width="12" height="12" rx="2.5" fill="#1c1c1d"/>
-<rect class="day" x="821" y="72" width="12" height="12" rx="2.5" fill="#1c1c1d"/>
-<rect class="day" x="821" y="87" width="12" height="12" rx="2.5" fill="#1c1c1d"/>
+<rect class="day" x="821" y="72" width="12" height="12" rx="2.5" fill="#f2a65a"/>
+<rect class="day" x="821" y="87" width="12" height="12" rx="2.5" fill="#f2a65a"/>
 <rect class="day" x="821" y="102" width="12" height="12" rx="2.5" fill="#1c1c1d"/>
-<rect class="day" x="821" y="117" width="12" height="12" rx="2.5" fill="#f2a65a"/>
+<rect class="day" x="821" y="117" width="12" height="12" rx="2.5" fill="#1c1c1d"/>
 <rect class="day" x="821" y="132" width="12" height="12" rx="2.5" fill="#1c1c1d"/>
 <rect class="day" x="821" y="147" width="12" height="12" rx="2.5" fill="#1c1c1d"/>
 <rect class="day" x="821" y="162" width="12" height="12" rx="2.5" fill="#1c1c1d"/>
-<rect class="day" x="836" y="72" width="12" height="12" rx="2.5" fill="#f2a65a"/>
-<rect class="day" x="836" y="87" width="12" height="12" rx="2.5" fill="#f2a65a"/>
-<rect class="day" x="836" y="102" width="12" height="12" rx="2.5" fill="#1c1c1d"/>
-<rect class="day" x="836" y="117" width="12" height="12" rx="2.5" fill="#1c1c1d"/>
-<rect class="day" x="836" y="132" width="12" height="12" rx="2.5" fill="#1c1c1d"/>
-<rect class="day" x="836" y="147" width="12" height="12" rx="2.5" fill="#1c1c1d"/>
-<rect class="day" x="836" y="162" width="12" height="12" rx="2.5" fill="#1c1c1d"/>
+<rect class="day" x="836" y="72" width="12" height="12" rx="2.5" fill="#1c1c1d"/>
 <rect class="day" x="743" y="192" width="12" height="12" rx="2.5" fill="#1c1c1d"/>
 <rect class="day" x="758" y="192" width="12" height="12" rx="2.5" fill="#5b4127"/>
 <rect class="day" x="773" y="192" width="12" height="12" rx="2.5" fill="#8a6036"/>
